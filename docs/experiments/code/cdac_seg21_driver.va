@@ -5,10 +5,10 @@
 // round_trip=0: 0..7, reset at 350..370 ns with the default timing.
 // round_trip=1: 0..7..0; final reset is delayed until after the return scan.
 module cdac_seg21_driver(
-    en_l0, en_l0_b, en_u0, en_u0_b,
-    en_l1, en_l1_b, en_u1, en_u1_b,
-    en_l2, en_l2_b, en_u2, en_u2_b,
-    en_l3, en_l3_b, en_u3, en_u3_b,
+    en_l0, en_l0_b, en_l1, en_l1_b,
+    en_l2, en_l2_b, en_l3, en_l3_b,
+    en_u0, en_u0_b, en_u1, en_u1_b,
+    en_u2, en_u2_b, en_u3, en_u3_b,
     rst, vss
 );
     output en_l0, en_l0_b, en_u0, en_u0_b;
@@ -32,7 +32,7 @@ module cdac_seg21_driver(
     parameter integer round_trip = 0 from [0:1];
 
     integer lower_on, upper_on, desired_upper, changed;
-    integer step_index, last_step, code, reset_on;
+    integer step_index, last_step, code, coarse_count, reset_on;
 
     analog begin
         @(initial_step) begin
@@ -53,7 +53,8 @@ module cdac_seg21_driver(
         @(timer(t_apply, t_step)) begin
             if (step_index <= last_step) begin
                 code = (step_index <= 7) ? step_index : (14 - step_index);
-                desired_upper = ((((1 << (code / 2)) - 1) << 1) | (code & 1));
+                coarse_count = code >> 1;
+                desired_upper = (((1 << coarse_count) - 1) << 1) | (code & 1);
                 changed = upper_on ^ desired_upper;
                 lower_on = lower_on & (15 ^ changed);
                 upper_on = upper_on & (15 ^ changed);

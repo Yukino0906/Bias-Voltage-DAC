@@ -1,4 +1,54 @@
 # Bias DAC Current Project State
+## November 29 — Integrated dual-channel schematic for the December 2 review
+
+Phase 1 now targets the selected hybrid CDAC with a shared unity-gain buffer model and two separately held gate biases. The [November 29 session](experiments/session-2026-11-29.md) contains the DUT wiring, five-mode driver, native periodic source deck, full-code extractor and characterization matrix. Fixed-age full-code extraction is complete. Exploratory temperature sweeps have begun. Long-hold retention, matched isolation, quantitative PVT coverage, PSRR, foundry Monte Carlo, noise and electrical energy measurements remain open. Layout, final sizing and the thermal budget are deferred to next semester.
+
+The November 29 Virtuoso image shows the assembled dual-channel schematic. The hybrid output VDAC drives the unity-gain VCVS. Its output VBUS feeds both hold cells, which have separate sampling controls and outputs VA and VB.
+
+The November 29 testbench screenshot shows bias2ch_seq connected to the integrated DUT. Independent 1 V sources drive Vu and VDD. Vl and both ground pins connect to ground. VA and VB are the held outputs.
+
+The first integrated 8 µs transient shows successive A3, B4, A1 and B6 writes. At 5.7532 µs, A reads 124.73 mV while B holds 499.72 mV. At 7.7532 µs, B reads 749.59 mV while A holds 124.74 mV. The largest absolute deviation among the programmed marker readings is approximately 0.41 mV. The rounded checkpoints establish the two stored bias levels at those read times. Peak disturbance, run corner and temperature remain unverified. The November 22 hold measurements used an ideal input source. See the [Week 14 report](reports/weekly%20task/BiasDAC_WeeklyTask_Week14_2026-11-29.docx).
+
+The integrated 60 µs mode 1 waveform shows eight held levels on both channels. A sweeps up then down, while B sweeps down then up. The written plateaus span roughly 0 to 875 mV with no visible reversal within a pass. The native ideal step is 125 mV. The 30 CSV write checkpoints, each at a 0.25 µs hold age, give four strictly monotonic curves, a minimum step of 124.820018 mV, maximum absolute DNL of 0.001445285 native LSB and maximum absolute endpoint INL of 0.000469430 fitted LSB. The largest absolute code error was 2.149271 mV below ideal at B7 on the final write. Revisiting the initial code 56 µs later gave changes of −1.898807 mV for A0 and −1.894938 mV for B7. A later fixed-code run below reproduces the downward shift while repeatedly commanding midscale. See the [Week 14 report](reports/weekly%20task/BiasDAC_WeeklyTask_Week14_2026-11-29.docx).
+
+With both channels held at command code 4 and refreshed alternately in mode 3, 15 successive post-write samples per channel fell by approximately 2.00 mV over 56 µs. Their mean changes were −142.782 µV for A and −142.761 µV for B per 4 µs refresh interval. At adjacent 2 µs checkpoints on the same held channel while the other channel was written, the net changes were all positive, from +0.426 to +0.437 µV. From the first to last mid-track samples, A fell 2.001861 mV and B fell 2.001561 mV. The shift was already visible during acquisition. The output-only capture leaves the physical cause undetermined. The [experiment log](experiments/session-2026-11-29.md) links the waveform data and per-write extraction.
+
+A 0–60 µs transient overlay shows five /VA temperature labels: 20 K, 77 K, 150 K, −40 °C and 27 °C. The curves separate visibly during acquisition, with some traces remaining below the 0.5 V target. The tagged CSV covers VA and VB at five distinct numeric temperatures. The sixth label, TT_4p2K, has temperature=27 °C and duplicates all four TT_27 time and voltage traces. At the fifteenth write, the A/B readings were 306.104/306.105 mV at 20 K, 437.144/437.144 mV at 77 K and 499.797/499.794 mV at 150 K for the same 500 mV target. A 4.2 K simulation requires a rerun at an effective Spectre temperature of −268.95 °C. Foundry model validity at cryogenic temperatures remains unverified. The [Week 14 report](reports/weekly%20task/BiasDAC_WeeklyTask_Week14_2026-11-29.docx) records this exploratory comparison.
+
+## November 22 — Detailed hold measurements and reports updated
+
+Week 13 Word report now has 17 pages; Sprint 6 Word report has 16 pages. Each retains 11 original circuit, symbol and simulation figures, with settings transcribed in tables. Four voltage-source property dialogs and the early ADE setup panel were removed per the user image policy; all parameter values and analysis remain. The persistent policy is recorded in AGENTS.md. The single-channel exact opening shift remains +197.77 uV, with +2.49 uV later change. Dual-channel VB reads 500.0 mV at 2.9214 us and 500.23 mV at 3.1322 us, an approximately +230 uV opening shift from rounded markers. User-reported later hold-change magnitude is 0.0004 mV = 0.4 uV; sign and separate endpoint voltages were not supplied. A shows a small continuous upward trend with no visible jump at B ON/OFF events; its roughly +3 uV rise over 1–5 us is only a visual estimate.
+
+Current fixture uses an ideal shared VIN source. Hybrid and buffer integration, matched quiet-control subtraction, precise endpoint capture and numerical convergence remain pending. Do not treat this as integrated DAC or cryogenic validation. All report pages reviewed; Word only, no final PDF or submission. See the [session log](experiments/session-2026-11-22.md) for exact data, qualifications and all image paths. Earlier status entries below are chronological snapshots superseded by this update.
+
+## November 22 — First two-channel transient recorded
+
+The voltage-source-driven two-channel bench now has a supplied waveform. VB reads492.35mV at1.8657us before writing and500.0mV at2.4214us during sampling; VA stays near375mV at overview scale. VB later remains near500mV through5us. Initial B voltage is unprogrammed and the500.0mV label is rounded. Fine disturbance/hold-error extraction and hybrid-plus-buffer integration remain pending. The screenshot is in Week13 Word page6 and Sprint6 Word page4; only Word updated. See the [session log](experiments/session-2026-11-22.md).
+
+## November 22 — Hold readings recorded in Week 13 and Sprint 6
+
+Precise user-supplied VH values are 375.0, 375.19777, 375.19798, 375.19809 and 375.20026 mV. The sampled opening shift is +197.77 uV, followed by +2.49 uV between the first post-opening and final samples. The user confirms that the middle pair straddles the 1.5 us input step. Its +0.11 uV sampled change includes intervening drift; exact timestamps and peak transient disturbance remain unmeasured. Both Word reports reflect this clarification. Both new original screenshots and the table are included in the five-page Week13 Word report and three-page [Sprint6 Word report](reports/sprint/sprint-06-2026-11-22.docx). All pages checked; final PDFs remain deferred. See the [session log](experiments/session-2026-11-22.md).
+
+## November 22 — First single-channel hold waveform
+
+The supplied 0–5 us waveform shows VH visually holding near 0.375 V after complementary control switching at 1 us and an input rise to 0.500 V at 1.5 us. This supports initial hold/isolation at overview resolution. Numerical opening error, feedthrough and drift await zoomed markers. Hybrid integration and two-channel testing remain pending. See the [session log](experiments/session-2026-11-22.md). The existing Week 13 Word report currently contains schematic/symbol evidence, preceding this new waveform.
+
+## November 22 — Week 13 and Sprint 6 progress report
+
+The single-channel TG plus 1 pF hold schematic and six-pin symbol are implemented in the user screenshots. The three-page [Week 13 Word report](reports/weekly%20task/BiasDAC_WeeklyTask_Week13_2026-11-22.docx) includes both original figures. Week 13 covers November 16–22 by calendar continuity; Week 12 (November 9–15) was paused per the user, who informed the mentor of a combined later update. Sprint 6 is user-confirmed. Single-channel testbench construction and simulation are next; dual-channel integration remains pending. Word only while the week remains active. See the [session log](experiments/session-2026-11-22.md).
+
+## November 22 — Hybrid selected, application/interface work resumed
+
+The user reports completing the earlier static/transition exploration and selects the 2+1 hybrid architecture for subsequent module work. Proceed directly to quantum-dot gate-bias interface research. Earlier comparison tasks are no longer prerequisites. The proposed next fixture is a shared hybrid DAC, a behavioral buffer and two independently sampled/held outputs. Investigate acquisition, switch-opening error, retention and inactive-channel disturbance during another channel's update. Application-specific load and accuracy limits remain open. No new simulation or remote edit is claimed. See the [November 22 session log](experiments/session-2026-11-22.md) for source evidence, assumptions and the next schematic step.
+
+
+## November 10 — three-way code readouts
+
+The Week 11 Word report now includes all eight binary and hybrid code samples and seven thermometer samples. At code 7 the signed errors are −539.9, −553.8 and −547.7 µV for binary, thermometer and hybrid. Sampling times vary. Thermometer code zero and common-delay extraction remain open. See the [measurement table](experiments/week-11-2026-11-08.md).
+
+## November 10 — first segmented transient
+
+The [Week 11 Word report](reports/weekly%20task/BiasDAC_WeeklyTask_Week11_2026-11-08.docx) covers November 2–8 and records the November 10 waveform as follow-up evidence. Eight marked codes rise from −189.8871 µV at code 0 to 874.4523 mV at code 7. The maximum absolute sampled error is 547.7 µV. See the [Week 11 log](experiments/week-11-2026-11-08.md) for all times and values. Transition measurements and matched three-way comparisons remain open.
 
 ## November 8 — segmented DAC session
 

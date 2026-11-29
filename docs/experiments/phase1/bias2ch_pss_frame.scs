@@ -1,0 +1,38 @@
+simulator lang=spectre
+// Two-channel phase-1 periodic testbench source include. Control levels 0 V / 1 V.
+// Copy the final testbench, omit bias2ch_seq and every other control voltage source.
+// Label the 21 DUT-side top-level nets exactly as below (case-sensitive), with VSS at 0.
+// Include once at circuit scope. Keep the DUT, supplies, references and loads in the TB.
+// Repeats every 1 ms, A=3 and B=4, each refreshed once/frame (1 kHz per channel).
+// Select driven shooting PSS, fundamental 1 kHz. Both outputs isolate during code changes.
+// Reset repeats once every frame across its boundary. This differs from VA mode 3's
+// single startup reset, so report it as a separate operating condition.
+// 0..20 ns         code 0 and reset asserted, both holds isolated.
+// 100/105 ns       break/make 0->3; A tracks 0.500..1.500 us.
+// 500.100/.105 us  break/make 3->4; B tracks 500.500..501.500 us.
+// 999.100/.105 us  break/make 4->0; both holds remain isolated.
+// 999.950 us       reset asserts, stays high through the boundary until 20 ns.
+// All edge times are 1 ns. Break/make start times differ by 5 ns.
+// These sources provide fixed logic levels referenced to 0. Drive supply ripple
+// separately on the chosen DUT supply rail, and document the reference connections.
+Vphase1_en_l0 (en_l0 0) vsource type=pwl pwlperiod=1m wave=[0 1  100n 1  101n 0  500105n 0  500106n 1  1m 1]
+Vphase1_en_l0_b (en_l0_b 0) vsource type=pwl pwlperiod=1m wave=[0 0  100n 0  101n 1  500105n 1  500106n 0  1m 0]
+Vphase1_en_l1 (en_l1 0) vsource type=pwl pwlperiod=1m wave=[0 1  100n 1  101n 0  999105n 0  999106n 1  1m 1]
+Vphase1_en_l1_b (en_l1_b 0) vsource type=pwl pwlperiod=1m wave=[0 0  100n 0  101n 1  999105n 1  999106n 0  1m 0]
+Vphase1_en_l2 (en_l2 0) vsource type=pwl pwlperiod=1m wave=[0 1  500100n 1  500101n 0  999105n 0  999106n 1  1m 1]
+Vphase1_en_l2_b (en_l2_b 0) vsource type=pwl pwlperiod=1m wave=[0 0  500100n 0  500101n 1  999105n 1  999106n 0  1m 0]
+Vphase1_en_l3 (en_l3 0) vsource type=pwl pwlperiod=1m wave=[0 1  1m 1]
+Vphase1_en_l3_b (en_l3_b 0) vsource type=pwl pwlperiod=1m wave=[0 0  1m 0]
+Vphase1_en_u0 (en_u0 0) vsource type=pwl pwlperiod=1m wave=[0 0  105n 0  106n 1  500100n 1  500101n 0  1m 0]
+Vphase1_en_u0_b (en_u0_b 0) vsource type=pwl pwlperiod=1m wave=[0 1  105n 1  106n 0  500100n 0  500101n 1  1m 1]
+Vphase1_en_u1 (en_u1 0) vsource type=pwl pwlperiod=1m wave=[0 0  105n 0  106n 1  999100n 1  999101n 0  1m 0]
+Vphase1_en_u1_b (en_u1_b 0) vsource type=pwl pwlperiod=1m wave=[0 1  105n 1  106n 0  999100n 0  999101n 1  1m 1]
+Vphase1_en_u2 (en_u2 0) vsource type=pwl pwlperiod=1m wave=[0 0  500105n 0  500106n 1  999100n 1  999101n 0  1m 0]
+Vphase1_en_u2_b (en_u2_b 0) vsource type=pwl pwlperiod=1m wave=[0 1  500105n 1  500106n 0  999100n 0  999101n 1  1m 1]
+Vphase1_en_u3 (en_u3 0) vsource type=pwl pwlperiod=1m wave=[0 0  1m 0]
+Vphase1_en_u3_b (en_u3_b 0) vsource type=pwl pwlperiod=1m wave=[0 1  1m 1]
+Vphase1_rst (rst 0) vsource type=pwl pwlperiod=1m wave=[0 1  20n 1  21n 0  999950n 0  999951n 1  1m 1]
+Vphase1_sample_A (sample_A 0) vsource type=pwl pwlperiod=1m wave=[0 0  500n 0  501n 1  1500n 1  1501n 0  1m 0]
+Vphase1_sample_A_b (sample_A_b 0) vsource type=pwl pwlperiod=1m wave=[0 1  500n 1  501n 0  1500n 0  1501n 1  1m 1]
+Vphase1_sample_B (sample_B 0) vsource type=pwl pwlperiod=1m wave=[0 0  500500n 0  500501n 1  501500n 1  501501n 0  1m 0]
+Vphase1_sample_B_b (sample_B_b 0) vsource type=pwl pwlperiod=1m wave=[0 1  500500n 1  500501n 0  501500n 0  501501n 1  1m 1]

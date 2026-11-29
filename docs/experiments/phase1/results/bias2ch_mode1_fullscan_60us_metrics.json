@@ -1,0 +1,801 @@
+{
+  "mode": 1,
+  "Vl_V": 0.0,
+  "Vu_V": 1.0,
+  "native_LSB_V": 0.125,
+  "writes": [
+    {
+      "slot": 0,
+      "channel": "A",
+      "code": 0,
+      "hold_time_us": 1.75,
+      "target_V": 0.0,
+      "hold_V": -0.00010869042885901901,
+      "hold_minus_ideal_uV": -108.69042885901901,
+      "abs_hold_error_uV": 108.69042885901901
+    },
+    {
+      "slot": 1,
+      "channel": "B",
+      "code": 7,
+      "hold_time_us": 3.75,
+      "target_V": 0.875,
+      "hold_V": 0.8747456683073801,
+      "hold_minus_ideal_uV": -254.3316926199024,
+      "abs_hold_error_uV": 254.3316926199024
+    },
+    {
+      "slot": 2,
+      "channel": "A",
+      "code": 1,
+      "hold_time_us": 5.75,
+      "target_V": 0.125,
+      "hold_V": 0.1247113273392531,
+      "hold_minus_ideal_uV": -288.67266074690536,
+      "abs_hold_error_uV": 288.67266074690536
+    },
+    {
+      "slot": 3,
+      "channel": "B",
+      "code": 6,
+      "hold_time_us": 7.75,
+      "target_V": 0.75,
+      "hold_V": 0.7495650076735438,
+      "hold_minus_ideal_uV": -434.9923264561628,
+      "abs_hold_error_uV": 434.9923264561628
+    },
+    {
+      "slot": 4,
+      "channel": "A",
+      "code": 2,
+      "hold_time_us": 9.75,
+      "target_V": 0.25,
+      "hold_V": 0.24955387830970807,
+      "hold_minus_ideal_uV": -446.1216902919285,
+      "abs_hold_error_uV": 446.1216902919285
+    },
+    {
+      "slot": 5,
+      "channel": "B",
+      "code": 5,
+      "hold_time_us": 11.75,
+      "target_V": 0.625,
+      "hold_V": 0.624418451487283,
+      "hold_minus_ideal_uV": -581.5485127169673,
+      "abs_hold_error_uV": 581.5485127169673
+    },
+    {
+      "slot": 6,
+      "channel": "A",
+      "code": 3,
+      "hold_time_us": 13.75,
+      "target_V": 0.375,
+      "hold_V": 0.374382718429218,
+      "hold_minus_ideal_uV": -617.2815707820023,
+      "abs_hold_error_uV": 617.2815707820023
+    },
+    {
+      "slot": 7,
+      "channel": "B",
+      "code": 4,
+      "hold_time_us": 15.75,
+      "target_V": 0.5,
+      "hold_V": 0.49928683535505336,
+      "hold_minus_ideal_uV": -713.16464494664,
+      "abs_hold_error_uV": 713.16464494664
+    },
+    {
+      "slot": 8,
+      "channel": "A",
+      "code": 4,
+      "hold_time_us": 17.75,
+      "target_V": 0.5,
+      "hold_V": 0.4992296652247498,
+      "hold_minus_ideal_uV": -770.334775250181,
+      "abs_hold_error_uV": 770.334775250181
+    },
+    {
+      "slot": 9,
+      "channel": "B",
+      "code": 3,
+      "hold_time_us": 19.75,
+      "target_V": 0.375,
+      "hold_V": 0.3741909215661445,
+      "hold_minus_ideal_uV": -809.0784338555256,
+      "abs_hold_error_uV": 809.0784338555256
+    },
+    {
+      "slot": 10,
+      "channel": "A",
+      "code": 5,
+      "hold_time_us": 21.75,
+      "target_V": 0.625,
+      "hold_V": 0.6240770173903253,
+      "hold_minus_ideal_uV": -922.9826096747163,
+      "abs_hold_error_uV": 922.9826096747163
+    },
+    {
+      "slot": 11,
+      "channel": "B",
+      "code": 2,
+      "hold_time_us": 23.75,
+      "target_V": 0.25,
+      "hold_V": 0.2490668021145525,
+      "hold_minus_ideal_uV": -933.1978854474899,
+      "abs_hold_error_uV": 933.1978854474899
+    },
+    {
+      "slot": 12,
+      "channel": "A",
+      "code": 6,
+      "hold_time_us": 25.75,
+      "target_V": 0.75,
+      "hold_V": 0.7489378858664105,
+      "hold_minus_ideal_uV": -1062.1141335894756,
+      "abs_hold_error_uV": 1062.1141335894756
+    },
+    {
+      "slot": 13,
+      "channel": "B",
+      "code": 1,
+      "hold_time_us": 27.75,
+      "target_V": 0.125,
+      "hold_V": 0.12393467650125668,
+      "hold_minus_ideal_uV": -1065.3234987433175,
+      "abs_hold_error_uV": 1065.3234987433175
+    },
+    {
+      "slot": 14,
+      "channel": "A",
+      "code": 7,
+      "hold_time_us": 29.75,
+      "target_V": 0.875,
+      "hold_V": 0.8737938964658344,
+      "hold_minus_ideal_uV": -1206.1035341656145,
+      "abs_hold_error_uV": 1206.1035341656145
+    },
+    {
+      "slot": 15,
+      "channel": "B",
+      "code": 0,
+      "hold_time_us": 31.75,
+      "target_V": 0.0,
+      "hold_V": -0.00120533491841414,
+      "hold_minus_ideal_uV": -1205.33491841414,
+      "abs_hold_error_uV": 1205.33491841414
+    },
+    {
+      "slot": 16,
+      "channel": "A",
+      "code": 6,
+      "hold_time_us": 33.75,
+      "target_V": 0.75,
+      "hold_V": 0.748642453891414,
+      "hold_minus_ideal_uV": -1357.5461085859608,
+      "abs_hold_error_uV": 1357.5461085859608
+    },
+    {
+      "slot": 17,
+      "channel": "B",
+      "code": 1,
+      "hold_time_us": 35.75,
+      "target_V": 0.125,
+      "hold_V": 0.12364341670658947,
+      "hold_minus_ideal_uV": -1356.5832934105265,
+      "abs_hold_error_uV": 1356.5832934105265
+    },
+    {
+      "slot": 18,
+      "channel": "A",
+      "code": 5,
+      "hold_time_us": 37.75,
+      "target_V": 0.625,
+      "hold_V": 0.6235061944594169,
+      "hold_minus_ideal_uV": -1493.805540583093,
+      "abs_hold_error_uV": 1493.805540583093
+    },
+    {
+      "slot": 19,
+      "channel": "B",
+      "code": 2,
+      "hold_time_us": 39.75,
+      "target_V": 0.25,
+      "hold_V": 0.2485041824398352,
+      "hold_minus_ideal_uV": -1495.8175601648138,
+      "abs_hold_error_uV": 1495.8175601648138
+    },
+    {
+      "slot": 20,
+      "channel": "A",
+      "code": 4,
+      "hold_time_us": 41.75,
+      "target_V": 0.5,
+      "hold_V": 0.4984126548834461,
+      "hold_minus_ideal_uV": -1587.3451165538954,
+      "abs_hold_error_uV": 1587.3451165538954
+    },
+    {
+      "slot": 21,
+      "channel": "B",
+      "code": 3,
+      "hold_time_us": 43.75,
+      "target_V": 0.375,
+      "hold_V": 0.37336162035282333,
+      "hold_minus_ideal_uV": -1638.3796471766686,
+      "abs_hold_error_uV": 1638.3796471766686
+    },
+    {
+      "slot": 22,
+      "channel": "A",
+      "code": 3,
+      "hold_time_us": 45.75,
+      "target_V": 0.375,
+      "hold_V": 0.3733132511968434,
+      "hold_minus_ideal_uV": -1686.7488031566124,
+      "abs_hold_error_uV": 1686.7488031566124
+    },
+    {
+      "slot": 23,
+      "channel": "B",
+      "code": 4,
+      "hold_time_us": 47.75,
+      "target_V": 0.5,
+      "hold_V": 0.4982261977627459,
+      "hold_minus_ideal_uV": -1773.8022372540963,
+      "abs_hold_error_uV": 1773.8022372540963
+    },
+    {
+      "slot": 24,
+      "channel": "A",
+      "code": 2,
+      "hold_time_us": 49.75,
+      "target_V": 0.25,
+      "hold_V": 0.24821006628217443,
+      "hold_minus_ideal_uV": -1789.9337178255703,
+      "abs_hold_error_uV": 1789.9337178255703
+    },
+    {
+      "slot": 25,
+      "channel": "B",
+      "code": 5,
+      "hold_time_us": 51.75,
+      "target_V": 0.625,
+      "hold_V": 0.6230882485092414,
+      "hold_minus_ideal_uV": -1911.7514907586176,
+      "abs_hold_error_uV": 1911.7514907586176
+    },
+    {
+      "slot": 26,
+      "channel": "A",
+      "code": 1,
+      "hold_time_us": 53.75,
+      "target_V": 0.125,
+      "hold_V": 0.12310186603297586,
+      "hold_minus_ideal_uV": -1898.1339670241375,
+      "abs_hold_error_uV": 1898.1339670241375
+    },
+    {
+      "slot": 27,
+      "channel": "B",
+      "code": 6,
+      "hold_time_us": 55.75,
+      "target_V": 0.75,
+      "hold_V": 0.7479613314885394,
+      "hold_minus_ideal_uV": -2038.6685114606173,
+      "abs_hold_error_uV": 2038.6685114606173
+    },
+    {
+      "slot": 28,
+      "channel": "A",
+      "code": 0,
+      "hold_time_us": 57.75,
+      "target_V": 0.0,
+      "hold_V": -0.002007496953789486,
+      "hold_minus_ideal_uV": -2007.4969537894858,
+      "abs_hold_error_uV": 2007.4969537894858
+    },
+    {
+      "slot": 29,
+      "channel": "B",
+      "code": 7,
+      "hold_time_us": 59.75,
+      "target_V": 0.875,
+      "hold_V": 0.8728507293462041,
+      "hold_minus_ideal_uV": -2149.270653795887,
+      "abs_hold_error_uV": 2149.270653795887
+    }
+  ],
+  "held_transfer": {
+    "A_ascending": {
+      "slots_by_code_0_to_7": [
+        0,
+        2,
+        4,
+        6,
+        8,
+        10,
+        12,
+        14
+      ],
+      "held_V_by_code_0_to_7": [
+        -0.00010869042885901901,
+        0.1247113273392531,
+        0.24955387830970807,
+        0.374382718429218,
+        0.4992296652247498,
+        0.6240770173903253,
+        0.7489378858664105,
+        0.8737938964658344
+      ],
+      "offset_V": -0.00010869042885901901,
+      "endpoint_gain_error_V": -0.0010974131053066438,
+      "gain_error_percent_of_ideal_endpoint_span": -0.12541864060647834,
+      "min_step_V": 0.12482001776811211,
+      "strictly_increasing": true,
+      "DNL_native_LSB_by_step_0_to_6": [
+        -0.0014398578551031438,
+        -0.0012595922363601852,
+        -0.0013692790439205904,
+        -0.0012244256357454297,
+        -0.0012211826753962818,
+        -0.0011130521913180758,
+        -0.0011519152046091108
+      ],
+      "max_abs_DNL_native_LSB": 0.0014398578551031438,
+      "endpoint_INL_fit_LSB_by_code_0_to_7": [
+        0.0,
+        -0.0001859046080706274,
+        -0.00019131722679874828,
+        -0.00030655439354244766,
+        -0.0002767562507976485,
+        -0.00024371107531983172,
+        -0.0001023996296786465,
+        0.0
+      ],
+      "max_abs_endpoint_INL_fit_LSB": 0.00030655439354244766
+    },
+    "A_descending": {
+      "slots_by_code_0_to_7": [
+        28,
+        26,
+        24,
+        22,
+        20,
+        18,
+        16,
+        14
+      ],
+      "held_V_by_code_0_to_7": [
+        -0.002007496953789486,
+        0.12310186603297586,
+        0.24821006628217443,
+        0.3733132511968434,
+        0.4984126548834461,
+        0.6235061944594169,
+        0.748642453891414,
+        0.8737938964658344
+      ],
+      "offset_V": -0.002007496953789486,
+      "endpoint_gain_error_V": 0.0008013934196238193,
+      "gain_error_percent_of_ideal_endpoint_span": 0.09158781938558569,
+      "min_step_V": 0.1250935395759708,
+      "strictly_increasing": true,
+      "DNL_native_LSB_by_step_0_to_6": [
+        0.0008749038941227028,
+        0.0008656019935884274,
+        0.0008254793173516628,
+        0.0007952294928217363,
+        0.0007483166077664194,
+        0.0010900754559770576,
+        0.00121154059536277
+      ],
+      "max_abs_DNL_native_LSB": 0.00121154059536277,
+      "endpoint_INL_fit_LSB_by_code_0_to_7": [
+        0.0,
+        -4.093680660465884e-05,
+        -9.116700213133236e-05,
+        -0.00018148316003572694,
+        -0.0003020214626673869,
+        -0.0004694297231819918,
+        -0.0002953918585454729,
+        0.0
+      ],
+      "max_abs_endpoint_INL_fit_LSB": 0.0004694297231819918
+    },
+    "B_descending": {
+      "slots_by_code_0_to_7": [
+        15,
+        13,
+        11,
+        9,
+        7,
+        5,
+        3,
+        1
+      ],
+      "held_V_by_code_0_to_7": [
+        -0.00120533491841414,
+        0.12393467650125668,
+        0.2490668021145525,
+        0.3741909215661445,
+        0.49928683535505336,
+        0.624418451487283,
+        0.7495650076735438,
+        0.8747456683073801
+      ],
+      "offset_V": -0.00120533491841414,
+      "endpoint_gain_error_V": 0.0009510032257942225,
+      "gain_error_percent_of_ideal_endpoint_span": 0.10868608294791748,
+      "min_step_V": 0.12509591378890889,
+      "strictly_increasing": true,
+      "DNL_native_LSB_by_step_0_to_6": [
+        0.0011200913573665705,
+        0.001057004906366732,
+        0.000992955612735713,
+        0.0007673103112710855,
+        0.0010529290578373818,
+        0.0011724494900864357,
+        0.0014452850706900833
+      ],
+      "max_abs_DNL_native_LSB": 0.0014452850706900833,
+      "endpoint_INL_fit_LSB_by_code_0_to_7": [
+        0.0,
+        3.319445013978264e-05,
+        3.3709410309656863e-06,
+        -9.043232461738564e-05,
+        -0.0004096359129486885,
+        -0.0004435308455163999,
+        -0.00035803510687810834,
+        0.0
+      ],
+      "max_abs_endpoint_INL_fit_LSB": 0.0004435308455163999
+    },
+    "B_ascending": {
+      "slots_by_code_0_to_7": [
+        15,
+        17,
+        19,
+        21,
+        23,
+        25,
+        27,
+        29
+      ],
+      "held_V_by_code_0_to_7": [
+        -0.00120533491841414,
+        0.12364341670658947,
+        0.2485041824398352,
+        0.37336162035282333,
+        0.4982261977627459,
+        0.6230882485092414,
+        0.7479613314885394,
+        0.8728507293462041
+      ],
+      "offset_V": -0.00120533491841414,
+      "endpoint_gain_error_V": -0.0009439357353817623,
+      "gain_error_percent_of_ideal_endpoint_span": -0.10787836975791887,
+      "min_step_V": 0.12484875162500361,
+      "strictly_increasing": true,
+      "DNL_native_LSB_by_step_0_to_6": [
+        -0.0012099869999711022,
+        -0.0011138741340342984,
+        -0.0011404966960948393,
+        -0.0010833807206194201,
+        -0.00110359402803617,
+        -0.0010153361656159987,
+        -0.0008848171386821591
+      ],
+      "max_abs_DNL_native_LSB": 0.0012099869999711022,
+      "endpoint_INL_fit_LSB_by_code_0_to_7": [
+        0.0,
+        -0.00013134499523152787,
+        -0.00016647332755876428,
+        -0.00022825297294914833,
+        -0.00023285496053834543,
+        -0.0002576920848799392,
+        -0.0001941760328359357,
+        0.0
+      ],
+      "max_abs_endpoint_INL_fit_LSB": 0.0002576920848799392
+    }
+  },
+  "measurement_scope": "hold_only",
+  "source_csv": "bias2ch_mode1_fullscan_60us.csv",
+  "source_sha256": "1c7cdb2708861f900160309bf24571b3389ba2306245bf955ea2d7e919089ee1",
+  "inactive_channel_checkpoints": {
+    "interval_us": 2.0,
+    "description": "Voltage change on the previously written channel over the following write to the opposite channel. Includes elapsed hold drift and any coupled disturbances. Endpoint differences do not capture edge peaks.",
+    "pairs": [
+      {
+        "channel": "A",
+        "held_code": 0,
+        "original_slot": 0,
+        "before_us": 1.75,
+        "after_us": 3.75,
+        "before_V": -0.00010869042885901901,
+        "after_V": 8.20471140946158e-05,
+        "net_change_uV": 190.7375429536348
+      },
+      {
+        "channel": "B",
+        "held_code": 7,
+        "original_slot": 1,
+        "before_us": 3.75,
+        "after_us": 5.75,
+        "before_V": 0.8747456683073801,
+        "after_V": 0.874732175938843,
+        "net_change_uV": -13.492368537093569
+      },
+      {
+        "channel": "A",
+        "held_code": 1,
+        "original_slot": 2,
+        "before_us": 5.75,
+        "after_us": 7.75,
+        "before_V": 0.1247113273392531,
+        "after_V": 0.12471864874212558,
+        "net_change_uV": 7.321402872489946
+      },
+      {
+        "channel": "B",
+        "held_code": 6,
+        "original_slot": 3,
+        "before_us": 7.75,
+        "after_us": 9.75,
+        "before_V": 0.7495650076735438,
+        "after_V": 0.7495622250739045,
+        "net_change_uV": -2.7825996393726626
+      },
+      {
+        "channel": "A",
+        "held_code": 2,
+        "original_slot": 4,
+        "before_us": 9.75,
+        "after_us": 11.75,
+        "before_V": 0.24955387830970807,
+        "after_V": 0.24955705879733045,
+        "net_change_uV": 3.180487622378436
+      },
+      {
+        "channel": "B",
+        "held_code": 5,
+        "original_slot": 5,
+        "before_us": 11.75,
+        "after_us": 13.75,
+        "before_V": 0.624418451487283,
+        "after_V": 0.6244173524676807,
+        "net_change_uV": -1.0990196023241694
+      },
+      {
+        "channel": "A",
+        "held_code": 3,
+        "original_slot": 6,
+        "before_us": 13.75,
+        "after_us": 15.75,
+        "before_V": 0.374382718429218,
+        "after_V": 0.3743842804840791,
+        "net_change_uV": 1.5620548611261498
+      },
+      {
+        "channel": "B",
+        "held_code": 4,
+        "original_slot": 7,
+        "before_us": 15.75,
+        "after_us": 17.75,
+        "before_V": 0.49928683535505336,
+        "after_V": 0.49928726383722705,
+        "net_change_uV": 0.42848217368662844
+      },
+      {
+        "channel": "A",
+        "held_code": 4,
+        "original_slot": 8,
+        "before_us": 17.75,
+        "after_us": 19.75,
+        "before_V": 0.4992296652247498,
+        "after_V": 0.49922968300809006,
+        "net_change_uV": 0.01778334024482575
+      },
+      {
+        "channel": "B",
+        "held_code": 3,
+        "original_slot": 9,
+        "before_us": 19.75,
+        "after_us": 21.75,
+        "before_V": 0.3741909215661445,
+        "after_V": 0.3741928967669178,
+        "net_change_uV": 1.9752007733297994
+      },
+      {
+        "channel": "A",
+        "held_code": 5,
+        "original_slot": 10,
+        "before_us": 21.75,
+        "after_us": 23.75,
+        "before_V": 0.6240770173903253,
+        "after_V": 0.6240754801010375,
+        "net_change_uV": -1.537289287756316
+      },
+      {
+        "channel": "B",
+        "held_code": 2,
+        "original_slot": 11,
+        "before_us": 23.75,
+        "after_us": 25.75,
+        "before_V": 0.2490668021145525,
+        "after_V": 0.24907050880672119,
+        "net_change_uV": 3.706692168675696
+      },
+      {
+        "channel": "A",
+        "held_code": 6,
+        "original_slot": 12,
+        "before_us": 25.75,
+        "after_us": 27.75,
+        "before_V": 0.7489378858664105,
+        "after_V": 0.7489322774609676,
+        "net_change_uV": -5.608405442947273
+      },
+      {
+        "channel": "B",
+        "held_code": 1,
+        "original_slot": 13,
+        "before_us": 27.75,
+        "after_us": 29.75,
+        "before_V": 0.12393467650125668,
+        "after_V": 0.12394902115930959,
+        "net_change_uV": 14.344658052903302
+      },
+      {
+        "channel": "A",
+        "held_code": 7,
+        "original_slot": 14,
+        "before_us": 29.75,
+        "after_us": 31.75,
+        "before_V": 0.8737938964658344,
+        "after_V": 0.8735982091644708,
+        "net_change_uV": -195.68730136354517
+      },
+      {
+        "channel": "B",
+        "held_code": 0,
+        "original_slot": 15,
+        "before_us": 31.75,
+        "after_us": 33.75,
+        "before_V": -0.00120533491841414,
+        "after_V": -0.0010544551440606832,
+        "net_change_uV": 150.8797743534568
+      },
+      {
+        "channel": "A",
+        "held_code": 6,
+        "original_slot": 16,
+        "before_us": 33.75,
+        "after_us": 35.75,
+        "before_V": 0.748642453891414,
+        "after_V": 0.7486368267320606,
+        "net_change_uV": -5.627159353482902
+      },
+      {
+        "channel": "B",
+        "held_code": 1,
+        "original_slot": 17,
+        "before_us": 35.75,
+        "after_us": 37.75,
+        "before_V": 0.12364341670658947,
+        "after_V": 0.12364968611320622,
+        "net_change_uV": 6.269406616743467
+      },
+      {
+        "channel": "A",
+        "held_code": 5,
+        "original_slot": 18,
+        "before_us": 37.75,
+        "after_us": 39.75,
+        "before_V": 0.6235061944594169,
+        "after_V": 0.623504659985925,
+        "net_change_uV": -1.5344734919375824
+      },
+      {
+        "channel": "B",
+        "held_code": 2,
+        "original_slot": 19,
+        "before_us": 39.75,
+        "after_us": 41.75,
+        "before_V": 0.2485041824398352,
+        "after_V": 0.24850694880776789,
+        "net_change_uV": 2.766367932699465
+      },
+      {
+        "channel": "A",
+        "held_code": 4,
+        "original_slot": 20,
+        "before_us": 41.75,
+        "after_us": 43.75,
+        "before_V": 0.4984126548834461,
+        "after_V": 0.4984126772687784,
+        "net_change_uV": 0.022385332310026484
+      },
+      {
+        "channel": "B",
+        "held_code": 3,
+        "original_slot": 21,
+        "before_us": 43.75,
+        "after_us": 45.75,
+        "before_V": 0.37336162035282333,
+        "after_V": 0.3733627770905293,
+        "net_change_uV": 1.1567377059540362
+      },
+      {
+        "channel": "A",
+        "held_code": 3,
+        "original_slot": 22,
+        "before_us": 45.75,
+        "after_us": 47.75,
+        "before_V": 0.3733132511968434,
+        "after_V": 0.3733148195815548,
+        "net_change_uV": 1.568384711436721
+      },
+      {
+        "channel": "B",
+        "held_code": 4,
+        "original_slot": 23,
+        "before_us": 47.75,
+        "after_us": 49.75,
+        "before_V": 0.4982261977627459,
+        "after_V": 0.4982257906299306,
+        "net_change_uV": -0.4071328152943643
+      },
+      {
+        "channel": "A",
+        "held_code": 2,
+        "original_slot": 24,
+        "before_us": 49.75,
+        "after_us": 51.75,
+        "before_V": 0.24821006628217443,
+        "after_V": 0.24821325653123136,
+        "net_change_uV": 3.190249056927996
+      },
+      {
+        "channel": "B",
+        "held_code": 5,
+        "original_slot": 25,
+        "before_us": 51.75,
+        "after_us": 53.75,
+        "before_V": 0.6230882485092414,
+        "after_V": 0.6230844596631583,
+        "net_change_uV": -3.7888460830970416
+      },
+      {
+        "channel": "A",
+        "held_code": 1,
+        "original_slot": 26,
+        "before_us": 53.75,
+        "after_us": 55.75,
+        "before_V": 0.12310186603297586,
+        "after_V": 0.12310931200653286,
+        "net_change_uV": 7.4459735569937235
+      },
+      {
+        "channel": "B",
+        "held_code": 6,
+        "original_slot": 27,
+        "before_us": 55.75,
+        "after_us": 57.75,
+        "before_V": 0.7479613314885394,
+        "after_V": 0.7478088818302376,
+        "net_change_uV": -152.4496583017454
+      },
+      {
+        "channel": "A",
+        "held_code": 0,
+        "original_slot": 28,
+        "before_us": 57.75,
+        "after_us": 59.75,
+        "before_V": -0.002007496953789486,
+        "after_V": -0.0018067129174319074,
+        "net_change_uV": 200.7840363575785
+      }
+    ]
+  }
+}
